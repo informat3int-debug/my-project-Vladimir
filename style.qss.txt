@@ -1,0 +1,21 @@
+p{color:white;
+font-size:16pt;
+font-weight:700;
+text-align:center; }
+div{ color: white; }
+ol{ color: white;}
+a {decoration: none;}
+font{font-family: "monotape corsiva";
+font-size:14pt
+color:white;}
+.dtn
+{border:3px solid #fe0000;
+fon-size:20px;
+color: #fe0000
+text-decoration: none;
+text-transform:uppercase;
+widht:400px
+height:60px
+display: black;
+text-align:center;
+line-height:60px;}
